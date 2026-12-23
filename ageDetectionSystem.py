@@ -1,3 +1,7 @@
+### Author: Carole MILLOT
+### This script builds a 3 layers MLP to estimate the precise age of a speaker. More information is available in the Chapter 9 of the PhD dissertation.
+### Note : this script was debugged using ChatGPT-4o.
+
 import io
 import json
 import lightning.pytorch as pl
