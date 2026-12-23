@@ -1,4 +1,7 @@
 Text writing preferences: "UTF-8"
+# Author: Carole MILLOT
+# This script reads a .wav file from the PTSVOX corpus and its associated TextGrid. Using the TextGrid, it first removes silences annotated as [pause] longer than 0.5s.
+# Then, it concatenates back the file and cuts it in 3 seconds utterances.
 
 dossier$ = "files/"
 regexp$ = dossier$ + "*.textgrid"
