@@ -1,4 +1,6 @@
 Text writing preferences: "UTF-8"
+# Author: Carole MILLOT
+# This script extracts the mean Center of Gravity of .wav files for each label in the associated TextGrid.
 
 dossier$ = "files/"
 regexp$ = dossier$ + "*.TextGrid"
@@ -7,7 +9,6 @@ liste = Create Strings as file list: "fileList", regexp$
 
 result$ = dossier$ + "cogMeasures.txt"
 fileappend 'result$' Fichier 'tab$' Label 'tab$' seg_Start 'tab$' seg_End 'tab$' t 'tab$' t_ms 'tab$' CoG 'tab$' 'newline$'
-
 
 nombreFichiers = Get number of strings
 
